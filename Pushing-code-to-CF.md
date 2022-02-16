@@ -37,7 +37,7 @@ The cf CLI is the official command line client for Cloud Foundry.
 2. Create Sample Application in local machine. 
 ***
 
-Create a sample Microservice in Java and create a build 
+refer git@github.com:ps-sarath/sre-demo-springboot for a sample app
 
 Manifest.yml file - Manifests provide consistency and reproducibility, and can help you automate deploying apps.
 
